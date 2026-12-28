@@ -1,0 +1,12 @@
+witnesses Golomb, prefix max ratios match bounds.csv for n=41..50
+negative control 1 (perturbed mark) rejected
+negative control 2 (bound lowered by 1e-6) rejected
+PASS
+witness n=44: 1035 pair sums distinct
+witness n=46: 1128 pair sums distinct
+witness n=47: 1176 pair sums distinct
+witness n=50: 1326 pair sums distinct
+integer inequalities hold and are tight for n=41..50
+PASS
+SAT restart=0 nodes=32584 witness: 0 1 4 9 15 25 37 57 75 98 124 153 183 217 260 287 350 390 441 485 586 632 704 841 843 953 1000 1082 1248 1300 1388 1494 1608 1725 1764 1912 2037 2044 2271 2355 2435 2664
+ALL CHECKS PASS
