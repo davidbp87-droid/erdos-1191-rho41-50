@@ -1,0 +1,69 @@
+n=44 V=8/5 seed=23 noise=0.03 tb=0.70 ts=0.0075 keep=7
+NO SAT restarts=5 elapsed=30.0
+rc=2
+n=45 V=13/8 seed=29 noise=0.03 tb=0.70 ts=0.0075 keep=7
+NO SAT restarts=5 elapsed=31.7
+rc=2
+n=46 V=13/8 seed=31 noise=0.05 tb=0.68 ts=0.008 keep=7
+SAT restart=2 nodes=460049 witness: 0 1 4 9 15 25 37 57 75 98 124 153 183 217 263 294 339 411 493 512 574 614 743 745 835 921 972 1026 1105 1277 1404 1551 1614 1749 1819 1926 2058 2162 2253 2305 2450 2601 2758 2805 2945 3185 3386
+rc=0
+n=48 V=5/3 seed=37 noise=0.05 tb=0.68 ts=0.008 keep=7
+NO SAT restarts=4 elapsed=31.7
+rc=2
+n=47 V=13/8 seed=41 noise=0.05 tb=0.68 ts=0.008 keep=7
+NO SAT restarts=5 elapsed=30.4
+rc=2
+n=48 V=13/8 seed=43 noise=0.03 tb=0.68 ts=0.008 keep=7
+NO SAT restarts=5 elapsed=30.9
+rc=2
+n=50 V=5/3 seed=47 noise=0.05 tb=0.68 ts=0.008 keep=7
+NO SAT restarts=3 elapsed=31.6
+rc=2
+n=44 V=8/5 seed=53 noise=0.10 tb=0.62 ts=0.009 keep=6
+SAT restart=3 nodes=608792 witness: 0 1 4 9 15 25 37 55 68 102 125 144 164 196 222 270 314 374 446 507 630 637 686 799 894 911 1016 1097 1099 1250 1313 1451 1517 1607 1839 1914 2062 2091 2297 2370 2455 2621 2796 2904 3038
+rc=0
+n=45 V=8/5 seed=59 noise=0.10 tb=0.62 ts=0.009 keep=6
+NO SAT restarts=4 elapsed=30.3
+rc=2
+n=46 V=8/5 seed=61 noise=0.10 tb=0.62 ts=0.009 keep=6
+NO SAT restarts=5 elapsed=30.6
+rc=2
+n=48 V=7/4 seed=67 noise=0.10 tb=0.62 ts=0.009 keep=6
+SAT restart=0 nodes=37011 witness: 0 1 4 9 15 25 42 60 79 99 127 161 190 213 278 310 346 393 451 524 590 645 706 749 878 965 1065 1227 1249 1470 1472 1607 1614 1836 1907 2133 2164 2340 2490 2503 2667 2761 2956 3180 3338 3414 3483 3674 3981
+rc=0
+n=50 V=7/4 seed=71 noise=0.10 tb=0.62 ts=0.009 keep=6
+NO SAT restarts=3 elapsed=30.1
+rc=2
+n=47 V=13/8 seed=73 noise=0.10 tb=0.62 ts=0.009 keep=6
+NO SAT restarts=5 elapsed=30.2
+rc=2
+n=48 V=13/8 seed=79 noise=0.10 tb=0.62 ts=0.009 keep=6
+NO SAT restarts=5 elapsed=31.5
+rc=2
+n=49 V=7/4 seed=83 noise=0.05 tb=0.68 ts=0.008 keep=7
+SAT restart=0 nodes=5242 witness: 0 1 4 9 15 25 37 63 83 106 133 167 198 227 284 314 355 407 514 527 612 652 755 808 954 1001 1090 1212 1230 1380 1555 1587 1632 1771 2010 2088 2123 2264 2373 2429 2468 2732 2917 2993 3094 3455 3699 3750 3941 4165
+rc=0
+n=50 V=7/4 seed=89 noise=0.05 tb=0.68 ts=0.008 keep=7
+SAT restart=1 nodes=104358 witness: 0 1 4 9 15 25 37 64 84 110 129 163 186 229 280 318 370 426 468 512 605 659 717 832 920 990 1051 1133 1164 1411 1483 1551 1719 1793 1949 2030 2208 2256 2520 2653 2789 2923 2955 3135 3346 3529 3547 3719 3797 4091 4337
+rc=0
+n=47 V=5/3 seed=97 noise=0.10 tb=0.62 ts=0.009 keep=6
+NO SAT restarts=4 elapsed=30.9
+rc=2
+n=48 V=5/3 seed=101 noise=0.05 tb=0.68 ts=0.008 keep=7
+NO SAT restarts=3 elapsed=30.1
+rc=2
+n=50 V=5/3 seed=103 noise=0.10 tb=0.62 ts=0.009 keep=6
+NO SAT restarts=4 elapsed=30.6
+rc=2
+n=45 V=8/5 seed=107 noise=0.05 tb=0.68 ts=0.008 keep=7
+NO SAT restarts=6 elapsed=30.2
+rc=2
+n=47 V=17/10 seed=109 noise=0.05 tb=0.68 ts=0.008 keep=7
+SAT restart=0 nodes=747504 witness: 0 1 4 9 15 25 37 63 80 103 132 150 189 224 270 301 354 399 472 514 572 680 714 828 973 1056 1069 1209 1253 1387 1488 1621 1671 1760 1903 2071 2073 2266 2422 2478 2709 2799 2956 3016 3195 3353 3420 3680
+rc=0
+n=48 V=17/10 seed=113 noise=0.10 tb=0.62 ts=0.009 keep=6
+NO SAT restarts=4 elapsed=31.4
+rc=2
+n=50 V=17/10 seed=127 noise=0.05 tb=0.68 ts=0.008 keep=7
+NO SAT restarts=4 elapsed=30.4
+rc=2
